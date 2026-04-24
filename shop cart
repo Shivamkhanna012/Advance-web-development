@@ -1,0 +1,37 @@
+. package.json
+JSON
+"name": "shopcart",
+"version": " 1.0.0",
+"dependencies": {
+	"@popperjs/core .	11.8" 
+"bootstrap 
+"bootstrap-icons . 
+	"sass	77.6"
+"swiper . 
+"Vite 
+"scripts" 
+"dev": "vite",
+"build": "Vite build",
+"preview". "Vite preview"
+"devDependencies":  
+"fast-glob"• "A3.3.3"
+vite.config.js (Core Configuration)
+JavaScript import { defineConfig } from 'vite'; import { resolve } from 'path'; import glob from 'fast-glob';
+const htmlFiles = glob.sync('./src/**/*.html'); // Auto-detect all HTML pages
+export default defineConfig({
+base: './', root: resolve(_dirname, 'src'), // Dev server serves from src/ server: { host: true,
+port: 3000, open: true,
+css: { preprocessorOptions: { scss: { additionalData: @use "sass:math"; // Enables math functions in Sass
+build: { outDir: resolve(_dirname, 'dist'), emptyOutDir: true, rollupOptions: { input: htmlFiles.length ? Object.fromEntries( htmlFiles.map(file => [ file.replace(/A\.\/srcV/, ").replace(/\.html$/, 't), resolve(_dirname, file),
+) : resolve(_dirname, 'src/index.html'), output: { chunkFileNames: 'assets/js/[name].js', entryFileNames: 'assets/js/[name].js', assetFileNames: ( {name}) => { if (/\.(gifljpe?glpnglsvg)$/.test(name ?? t')) { return 'assets/images/[name] [extname]';
+if (/\.css$/.test(name ?? t')) { return 'assets/css/[name] [extname]'; return 'assets/[name] [extname]';
+<div class="col-md-4">
+<div class="card">
+<img src="assets/images/sofa.jpg" class="card-img-top" alt—"Comfy Sofa">
+<div class="card-body">
+<h5 class="card-title">Comfy Sofa Home-Office</h5>
+<p class="text-muted">$50 <span class="text-danger">-20%</span></p>
+<a href="#" class="btn btn-primary">View Details</a>
+</div>
+</div>
+JavaScript import Swiper from 'swiper'; new Swiper('.swiper', { / * options */ });
